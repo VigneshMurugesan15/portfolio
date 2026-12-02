@@ -1,4 +1,4 @@
-export type ProjectCategory = 'All' | 'Full-Stack' | 'Frontend' | 'Backend API'
+export type ProjectCategory = 'All' | 'Full-Stack' | 'Frontend' | 'Backend API' | '3D / WebGL'
 
 export interface Project {
   id: string
@@ -162,6 +162,42 @@ export const PROJECTS: Project[] = [
     accentColor: '#fb7185',
     visualTheme: 'mesh',
     liveUrl: 'https://github.com/VigneshMurugesan15',
+    repoUrl: 'https://github.com/VigneshMurugesan15',
+  },
+  {
+    id: 'ferrari-f40-3d',
+    index: '04',
+    title: 'Ferrari F40 3D Showcase',
+    subtitle: 'Interactive WebGL Studio & HDR Post-Processing',
+    category: '3D / WebGL',
+    year: '2025',
+    role: '3D Frontend Developer',
+    client: 'Personal Project',
+    summary:
+      'Zero-framework interactive 3D automotive showcase built with TypeScript, Vite, Vanilla HTML5/CSS3, and Three.js featuring GLTF 2.0 model rendering, clearcoat PBR paint switching, procedural HDR studio lighting, and viewport-synced HUD overlays.',
+    challenge:
+      'Achieving photorealistic automotive clearcoat reflections, Lexan headlight transparency, and crisp 360° hotspot camera transitions in the browser without heavy UI framework overhead.',
+    solution:
+      'Built a strict TypeScript Three.js pipeline with GLTFLoader, MeshPhysicalMaterial (Rosso Corsa, Bianco Fuji, Grigio Titanio, Nero Daytona), PMREMGenerator softbox/Midnight Garage HDR environments, procedural canvas contact shadows, and an EffectComposer + UnrealBloomPass + ACESFilmicToneMapping pipeline.',
+    stack: [
+      'TypeScript',
+      'Three.js',
+      'WebGL',
+      'GLTF 2.0',
+      'UnrealBloomPass',
+      'PMREMGenerator',
+      'OrbitControls',
+      'Vite',
+      'HTML5 / CSS3',
+    ],
+    metrics: [
+      { label: 'Engine', value: 'Three.js' },
+      { label: 'Tone Map', value: 'ACES Filmic' },
+      { label: 'Framework', value: 'Zero UI Lib' },
+    ],
+    accentColor: '#ef4444',
+    visualTheme: 'prism',
+    liveUrl: 'https://ferrari-f40-3d.vercel.app/',
     repoUrl: 'https://github.com/VigneshMurugesan15',
   },
 ]

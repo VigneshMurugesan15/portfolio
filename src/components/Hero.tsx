@@ -9,6 +9,7 @@ const MARQUEE_ITEMS = [
   'MYSQL',
   'FIREBASE',
   'HTML5 & CSS3',
+  'THREE.JS & WEBGL',
   'PYTHON & RAG',
 ]
 
@@ -95,7 +96,7 @@ export function Hero({ ready }: { ready: boolean }) {
               data-cursor="EXPLORE"
               className="group inline-flex items-center gap-3 rounded-full border border-[#f4f4f0]/20 bg-[#111114] px-6 py-3.5 font-mono text-xs tracking-widest text-[#f4f4f0] uppercase transition-all duration-300 hover:border-[#d4ff00] hover:bg-[#d4ff00] hover:text-[#09090b]"
             >
-              <span>Selected Works (03)</span>
+              <span>Selected Works (04)</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </a>
           </div>

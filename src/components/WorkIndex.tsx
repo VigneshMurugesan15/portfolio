@@ -4,7 +4,7 @@ import { ArrowUpRight, LayoutGrid, List } from 'lucide-react'
 import { PROJECTS, type Project, type ProjectCategory } from '../data/portfolio'
 import { ProjectArtwork } from './ProjectArtwork'
 
-const CATEGORIES: ProjectCategory[] = ['All', 'Full-Stack', 'Frontend', 'Backend API']
+const CATEGORIES: ProjectCategory[] = ['All', 'Full-Stack', 'Frontend', 'Backend API', '3D / WebGL']
 
 interface WorkIndexProps {
   onSelectProject: (project: Project) => void
